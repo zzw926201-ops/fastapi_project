@@ -29,3 +29,7 @@ day2/
 day3/
 day4/
 pictures/
+
+# day5 Chroma 向量数据库（本地持久化，不提交）
+day5/chroma_db/
+day5/chroma_db_test/

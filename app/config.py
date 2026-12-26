@@ -1,9 +1,12 @@
 # app/config.py
 import os
+from pathlib import Path
+
 from dotenv import load_dotenv
 
-# 加载项目根目录的 .env 文件中的环境变量
-load_dotenv()
+# 统一加载项目根目录的 .env 文件中的环境变量
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(PROJECT_ROOT / ".env")
 
 
 class Config:

@@ -1,5 +1,6 @@
-import os
 from openai import OpenAI
+
+from app.config import config
 from .base import BaseLLM
 
 
@@ -8,7 +9,7 @@ class DeepSeekAdapter(BaseLLM):
         self.model = model
         self.client = OpenAI(
             api_key=api_key,
-            base_url=os.getenv("BASE_URL")
+            base_url=config.BASE_URL
         )
 
     def chat(self, messages: list, stream: bool = False, **kwargs):
